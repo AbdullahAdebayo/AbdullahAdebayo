@@ -7,9 +7,9 @@
 
 
 ### 🌱 What I’m working on
-- Learning the fundamentals of Python
-- Exploring data structures and algorithms
-- Building small backend projects to grow my skills
+- Learning the fundamentals of Python.
+- Exploring data structures and algorithms.
+- Building small backend projects to grow my skills.
 
 
 ### 🎯 Goals
